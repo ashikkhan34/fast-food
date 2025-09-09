@@ -1,0 +1,223 @@
+ [
+    {
+      "id": 1,
+       "name": "Cheeseburger",
+      "category": "Burger",
+      "price": 5.99,
+      "calories": 350,
+      "ingredients": ["Beef Patty", "Cheddar Cheese", "Lettuce", "Tomato", "Bun"],
+      "available": true,
+      "rating": 4.5,
+      "image": "https://source.unsplash.com/400x300/?cheeseburger"
+    },
+    {
+      "id": 2,
+       "name": "Veggie Burger",
+      "category": "Burger",
+      "price": 4.99,
+      "calories": 280,
+      "ingredients": ["Veggie Patty", "Lettuce", "Tomato", "Pickles", "Bun"],
+      "available": true,
+      "rating": 4.2,
+      "image": "https://source.unsplash.com/400x300/?veggie-burger"
+    },
+    {
+      "id": 3,
+       "name": "Chicken Burger",
+      "category": "Burger",
+      "price": 6.49,
+      "calories": 320,
+      "ingredients": ["Chicken Patty", "Mayo", "Lettuce", "Bun"],
+      "available": false,
+      "rating": 4.0,
+      "image": "https://source.unsplash.com/400x300/?chicken-burger"
+    },
+    {
+      "id": 4,
+       "name": "Pepperoni Pizza",
+      "category": "Pizza",
+      "price": 9.99,
+      "calories": 700,
+      "ingredients": ["Dough", "Tomato Sauce", "Cheese", "Pepperoni"],
+      "available": true,
+      "rating": 4.7,
+      "image": "https://source.unsplash.com/400x300/?pepperoni-pizza"
+    },
+    {
+      "id": 5,
+       "name": "Margherita Pizza",
+      "category": "Pizza",
+      "price": 8.49,
+      "calories": 650,
+      "ingredients": ["Dough", "Tomato Sauce", "Mozzarella Cheese", "Basil"],
+      "available": true,
+      "rating": 4.6,
+      "image": "https://source.unsplash.com/400x300/?margherita-pizza"
+    },
+    {
+      "id": 6,
+       "name": "French Fries",
+      "category": "Sides",
+      "price": 2.49,
+      "calories": 220,
+      "ingredients": ["Potatoes", "Salt", "Oil"],
+      "available": true,
+      "rating": 4.3,
+      "image": "https://source.unsplash.com/400x300/?french-fries"
+    },
+    {
+      "id": 7,
+       "name": "Chicken Nuggets",
+      "category": "Sides",
+      "price": 3.99,
+      "calories": 300,
+      "ingredients": ["Chicken", "Breading", "Oil"],
+      "available": true,
+      "rating": 4.4,
+      "image": "https://source.unsplash.com/400x300/?chicken-nuggets"
+    },
+    {
+      "id": 8,
+       "name": "Coca Cola",
+      "category": "Drink",
+      "price": 1.99,
+      "calories": 150,
+      "ingredients": ["Carbonated Water", "Sugar", "Flavoring"],
+      "available": true,
+      "rating": 4.8,
+      "image": "https://source.unsplash.com/400x300/?coca-cola"
+    },
+    {
+      "id": 9,
+       "name": "Milkshake",
+      "category": "Drink",
+      "price": 3.49,
+      "calories": 450,
+      "ingredients": ["Milk", "Ice Cream", "Flavor Syrup"],
+      "available": true,
+      "rating": 4.6,
+      "image": "https://source.unsplash.com/400x300/?milkshake"
+    },
+    {
+      "id": 10,
+       "name": "Hot Dog",
+      "category": "Snacks",
+      "price": 4.49,
+      "calories": 320,
+      "ingredients": ["Sausage", "Bun", "Mustard", "Ketchup"],
+      "available": true,
+      "rating": 4.1,
+      "image": "https://source.unsplash.com/400x300/?hotdog"
+    },
+    {
+      "id": 11,
+       "name": "Onion Rings",
+      "category": "Sides",
+      "price": 2.99,
+      "calories": 250,
+      "ingredients": ["Onion", "Batter", "Oil"],
+      "available": true,
+      "rating": 4.0,
+      "image": "https://source.unsplash.com/400x300/?onion-rings"
+    },
+    {
+      "id": 12,
+       "name": "Grilled Chicken Wrap",
+      "category": "Wraps",
+      "price": 5.49,
+      "calories": 310,
+      "ingredients": ["Tortilla", "Grilled Chicken", "Lettuce", "Mayo"],
+      "available": false,
+      "rating": 4.2,
+      "image": "https://source.unsplash.com/400x300/?chicken-wrap"
+    },
+    {
+      "id": 13,
+       "name": "Ice Cream Cone",
+      "category": "Dessert",
+      "price": 1.49,
+      "calories": 200,
+      "ingredients": ["Milk", "Sugar", "Vanilla", "Cone"],
+      "available": true,
+      "rating": 4.5,
+      "image": "https://source.unsplash.com/400x300/?ice-cream-cone"
+    },
+    {
+      "id": 14,
+       "name": "Taco",
+      "category": "Mexican",
+      "price": 3.49,
+      "calories": 280,
+      "ingredients": ["Taco Shell", "Beef", "Cheese", "Lettuce", "Tomato"],
+      "available": true,
+      "rating": 4.4,
+      "image": "https://source.unsplash.com/400x300/?taco"
+    },
+    {
+      "id": 15,
+       "name": "Burrito",
+      "category": "Mexican",
+      "price": 6.99,
+      "calories": 500,
+      "ingredients": ["Tortilla", "Rice", "Beans", "Chicken", "Cheese"],
+      "available": true,
+      "rating": 4.7,
+      "image": "https://source.unsplash.com/400x300/?burrito"
+    },
+    {
+      "id": 16,
+       "name": "Club Sandwich",
+      "category": "Sandwich",
+      "price": 4.99,
+      "calories": 340,
+      "ingredients": ["Bread", "Turkey", "Lettuce", "Tomato", "Mayo"],
+      "available": true,
+      "rating": 4.3,
+      "image": "https://source.unsplash.com/400x300/?club-sandwich"
+    },
+    {
+      "id": 17,
+       "name": "Fried Chicken",
+      "category": "Chicken",
+      "price": 7.99,
+      "calories": 600,
+      "ingredients": ["Chicken", "Flour", "Oil", "Spices"],
+      "available": true,
+      "rating": 4.6,
+      "image": "https://source.unsplash.com/400x300/?fried-chicken"
+    },
+    {
+      "id": 18,
+       "name": "Caesar Salad",
+      "category": "Salad",
+      "price": 5.99,
+      "calories": 260,
+      "ingredients": ["Lettuce", "Croutons", "Parmesan", "Caesar Dressing"],
+      "available": true,
+      "rating": 4.1,
+      "image": "https://source.unsplash.com/400x300/?caesar-salad"
+    },
+    {
+      "id": 19,
+       "name": "Fish and Chips",
+      "category": "Seafood",
+      "price": 8.99,
+      "calories": 550,
+      "ingredients": ["Fish Fillet", "Batter", "Fries"],
+      "available": true,
+      "rating": 4.5,
+      "image": "https://source.unsplash.com/400x300/?fish-and-chips"
+    },
+    {
+      "id": 20,
+       "name": "Mozzarella Sticks",
+      "category": "Sides",
+      "price": 3.99,
+      "calories": 280,
+      "ingredients": ["Mozzarella", "Breadcrumbs", "Oil"],
+      "available": true,
+      "rating": 4.3,
+      "image": "https://source.unsplash.com/400x300/?mozzarella-sticks"
+    }
+  ]
+
